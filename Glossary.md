@@ -8,11 +8,11 @@
 
 ## About Glossary
 
-Lokalizi app Glossary contains about 68,000 terms that are used in Apple applications. Terms in the Glossary are translated into 36 languages. In total, the Glossary contains more than 1.5 million translation units.
+Lokalizi app Glossary contains about 68,000 terms. All these terms are already translated by Apple, and being used in Apple applications. Terms in the Glossary are translated into 36 languages. In total, the Glossary contains more than 1.5 million translation units.
 
-Lokalizi app provides a full-text search in the Glossary with a large number of settings. If you find a suitable term in the Glossary you can add it together with its translations to the T-Set as a new key. 
+Lokalizi app provides a full-text search in the Glossary with a large number of settings. If you find a suitable term in the Glossary you can add it along with its translations to the T-Set as a new key. 
 
-You can also use the glossary search to get text and message ideas for the application you are developing. Most of the terms used in the application menus can be found in the Glossary.
+You can also use the Glossary Search to get text and message ideas for the application you are developing. Most of the terms used in the application menus can be found in the Glossary.
 
 
 ## Glossary Screen
@@ -25,13 +25,13 @@ You can also use the glossary search to get text and message ideas for the appli
 
 At the top of the screen there is a text field for entering a search query and a switch for the `Use Full-Text Search` and `Use Exact-Match Search` search settings.
 
-On the sidebar of the screen there is a Full-Text Search Settings block. The use of the settings is described in details in the sections below on this page:
+In the sidebar of the screen there is a Full-Text Options block. The use of the settings is described in detail in the sections on this page below:
 
 * [Text Search Options](#Text-Search-Options)
 * [Phrase Search Options](#Phrase-Search-Options)
 * [Query String Options](#Query-String-Options)
 
-In the main part of the screen there is a list of search results. The list shows the terms found and additional information about the available translations of the term. Right Click on a term line to get the context menu or double click to open the term details screen.
+In the main part of the screen there is a list of search results. The list shows the terms found and additional information about the available translations of the term. Right Click on a term line to get the context menu or double click to open the `Glossary Unit Details` screen.
 
 <br /><br />
 
@@ -39,10 +39,10 @@ In the main part of the screen there is a list of search results. The list shows
   <img src="images/LokaliziGlosssaryUnitDetails.png" alt="Glossary"/>
 </p>
 
-The Glossary Unit Details screen contains a list of all translations of the term. On the first line is the term, below it are the translations of the term.
-On the screen you can view the translations, copy Source Text and Translation to the clipboard (use right-click on the translation line to get the context menu).
+The `Glossary Unit Details` screen contains a list of all translations of the term. The term is shown on the very first line, and below you can see all its translations. From this screen you can copy Source Text and Translation to the clipboard (use a right-click on the translation line to get the context menu).
 
-**Button  `Add as Keys`.** Creates a new key based on the given term and its translations.
+
+**`Add as Keys` Button.** Creates a new key based on the given term and its translations.
 
 
 ## Text Search Options
@@ -55,7 +55,7 @@ On the screen you can view the translations, copy Source Text and Translation to
 
 **Text Search Options.** If enabled, Lokalizi app performs full-text search using the following options:
 
-* **Use Fuzzy Search** - Enables fuzzy search. Find terms which are similar to the query text.
+* **Use Fuzzy Search** - Enables or disables fuzzy search. Find terms which are similar to the query text.
 * **Max Edits** - Used if `Use Fuzzy Search` is enabled. Maximum number of single-character edits required to match the specified query text. Value can be 1 or 2.
 * **Prefix Length** - Used if `Use Fuzzy Search` is enabled. Number of characters at the beginning of each word in the result that must exactly match.
 * **Max Expansions** - Used if `Use Fuzzy Search` is enabled. The maximum number of variations to generate and search for.

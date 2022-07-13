@@ -15,9 +15,9 @@
   <img src="images/LokaliziUploadButton.png" alt="Translate Button"/>
 </p>
 
-Translation Order is the fastest way to translate all the keys. In the current version of the Lokalizi app only machine translation is supported, human translation will be available soon.
+A Translation Order is the fastest way to translate all the keys. In the current version of Lokalizi app only machine translation is supported. Human translation will be available soon.
 
-To create a new translation order, use the green `Translate` button at the top of the main app screen.
+To create a new translation order use the green `Translate` button at the top of the main app screen.
 
 ## Step 1 - Get Quotes
 
@@ -27,7 +27,7 @@ To create a new translation order, use the green `Translate` button at the top o
   <img src="images/LokaliziTranslateGetQuotes.png" alt="Get Quotes"/>
 </p>
 
-Before getting quotes, you can filter the keys for translation using the following parameters (use the `Filter Keys` button):
+Before getting quotes you can filter the keys for translation using the following parameters (use the `Filter Keys` button):
 * include only keys in certain files
 * Include only keys that are not assigned to files
 * Include only keys already translated
@@ -35,9 +35,9 @@ Before getting quotes, you can filter the keys for translation using the followi
 
 You can also filter the translation languages (use the button `All Languages`).
 
-The `Use Glossary` switch activates or deactivates the ability to search for translations in the Glossary. More information about the Glossary can be found on the [Glossary](Glossary) page.
+The `Use Glossary` switch activates or deactivates the option to search for translations in the Glossary. More information about the Glossary can be found on the [Glossary](Glossary) page.
 
-After setting the order options, click the `Get Quotes` button to get quotes.
+As the order options are set click the `Get Quotes` button to get quotes.
 
 ## Step 2 - Checkout
 
@@ -49,9 +49,9 @@ After setting the order options, click the `Get Quotes` button to get quotes.
 
 
 
-Lokalizi app provides order quotes and statistical information such as number of translation languages, number of keys, number of translation units, number of words and characters to be translated, estimated completion time, translation price in coins.
+Lokalizi app provides order quotes and some statistical information such as number of translation languages, keys, translation units, words and characters to be translated, also estimated delivery time and a translation price in coins.
 
-To continue placing an order, click the `Checkout` button.
+If you are happy with all the order's details click the `Checkout` button.
 
 <br /><br />
 
@@ -59,7 +59,7 @@ To continue placing an order, click the `Checkout` button.
   <img src="images/LokaliziTranslateCheckout.png" alt="Checkout"/>
 </p>
 
-On the screen that appears, confirm the order and click the `Next` button.
+On the screen that appears confirm the order and click the `Next` button.
 
 ## Step 3 - Purchase coins
 
@@ -69,8 +69,10 @@ On the screen that appears, confirm the order and click the `Next` button.
   <img src="images/LokaliziTranslateCoins.png" alt="Purchase coins"/>
 </p>
 
-The next step is to pay for the order. If the user has the required amount of coins in their account, this step will be skipped and the user will be redirected to the `Place your order` screen.
-Click on the `Buy coins` button. Next, macOS will provide its interface to make an in-app purchase. Follow the instructions on the screen to complete in-app purchase.
+The next step is to pay for the order. 
+Click on the `Buy coins` button. Then, macOS will provide its interface to make an in-app purchase. Follow the instructions on the screen to complete an in-app purchase.
+
+If the user has the required amount of coins in their account this step will be skipped and the user will be redirected to the `Place your order` screen.
 
 <br /><br />
 
@@ -78,7 +80,8 @@ Click on the `Buy coins` button. Next, macOS will provide its interface to make 
   <img src="images/LokaliziTranslatePlaceOrder.png" alt="Place Order"/>
 </p>
 
-After successfully completing the in-app purchase, the user's balance will be topped up with the coins purchased and the app will prompt place you order. Click the `Place your order` button to complete the order placement.
+After the in-app purchase is successfully completed the user's balance will be topped up with the purchased coins and you will be sent back to Lokalizi app to place your order. Click the `Place your order` button to complete the order placement.
+
 
 <br /><br />
 
@@ -86,11 +89,12 @@ After successfully completing the in-app purchase, the user's balance will be to
   <img src="images/LokaliziTranslateOrderPlaced.png" alt="Order Placed"/>
 </p>
 
-Once the order was successfully placed, a confirmation of the order placement is displayed with the order number. The translation order starts executing immediately and the order status can be tracked on the `Order List` screen.
+Once the order has successfully been placed you will get an order confirmation and see order's number. The fulfillment of the order starts immediately after the order is confirmed. The progress/status of the order can be tracked on the `Order List` screen.
+
 
 ## Step 4 - Get order results
 
-After the order has been completed, the results of the translations are automatically assigned to the keys, you can see the translations on the `Key Details` screen and in the `Keys list`. More information about the `Key Details` screen can be found on the [Manage Keys](Manage-Keys) page.
+After the order has been completed the results of the translations are automatically assigned to the keys. You will see the translations on the `Key Details` screen and in the `Keys List`. More information about the `Key Details` screen can be found on the [Manage Keys](Manage-Keys) page.
 
 ## Order List Screen
 
@@ -100,9 +104,9 @@ After the order has been completed, the results of the translations are automati
   <img src="images/LokaliziTranslateOrderList.png" alt="Order List"/>
 </p>
 
-The `Order List Screen` can be accessed by clicking on the `Orders` button at the bottom of the application screen.
+The `Order List` Screen can be accessed by clicking on the `Orders` button at the bottom of the application screen.
 
-The `Order List Screen` provides information on all previously placed orders.
+The `Order List` Screen provides information of all previously placed orders.
 
 In the sidebar on the left there is a list of orders with the order number, order status and placement date.
 

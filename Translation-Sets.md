@@ -6,9 +6,10 @@
 
 ## About Translation Sets
 
-Lokalizi app uses Translation Sets (T-Sets) to organize translation keys. T-Set is simply a group of keys that will be shown in one list and can be filtered, sorted and searched. Only keys from the same T-Set can be included in a single translation order. You can think of T-Set as а Project (the term Project is used in some other applications for the similar purposes).
+Lokalizi app uses Translation Sets (T-Sets) to organize translation keys. T-Set is a group of keys that are displayed as a list and can be filtered, sorted and searched for. A single transaction order can include keys from the same T-set only, in other words keys from different T-sets cannot be combined into one translation order. To better understand keys and T-set dependance think about them like you would do about a Project and Tasks (like Project owns Tasks so T-Set owns Translation Keys).
 
-_How many keys can be loaded into one T-Set?_ If your app has multiple iOS .strings files, you can load them into one T-Set, the keys will be grouped by file within the T-Set. You can also add keys manually that are not included in any of the files. Such keys can be filtered later (for export or translation) by mark `Not in Files`. More information on managing keys can be found on the [Manage Keys](Manage-Keys) page.
+
+_How many keys can be loaded into one T-Set?_ If your app has multiple iOS .strings files, you can upload them into one T-Set, the keys will be grouped by file within the T-Set. You can also manually add keys that are not included in any of the files. Such keys can be filtered later (for export or translation) by selecting `Not in Files`. More information on managing keys can be found on the [Manage Keys](Manage-Keys) page.
 
 ## Creating new T-Set
 
@@ -53,10 +54,10 @@ You can use the `Settings` button at the top of the main app screen, or use the 
   <img src="images/LokaliziTSetSettings.png" alt="Translation Set Settings"/>
 </p>
 
-**Title.** Used just to identify a T-Set. It is shown in the list of T-Sets on the sidebar.
+**Title.** Used to identify a T-Set. T-Set Title is presented in the list of T-Sets on the sidebar.
 
 **Default Language.** A non-editable field, the default language (source language) for translations. In the current version of Lokalizi app the default language is English.
 
-**Languages.** The list of translation languages in this T-Set. You can add or remove languages by pressing the `Add/Remove` button, or use the `x` button in the language line to remove them.
+**Languages.** The list of translation languages in a certain T-Set. You can add or remove languages by clicking the `Add/Remove` button, or use the `x` button in the language line to remove them.
 
-**Removing a T-Set.** You can delete a T-Set by pressing the `Move To Trash` button on the `Settings` screen. The T-Set is moved to the Trash. The Trash is managed in the `Trash` screen, which can be accessed by pressing the `Trash` button at the bottom of the sidebar.
+**Removing a T-Set.** You can delete a T-Set by clicking the `Move To Trash` button on the `T-Set Settings` screen. The deleted T-Set is moved to the Trash. The Trash is managed on the `Trash` screen, which can be accessed by clicking the `Trash` button at the bottom of the sidebar.
