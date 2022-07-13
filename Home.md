@@ -6,7 +6,7 @@
 
 ## What is Lokalizi app?
 
-![Lokalizi Logo](https://github.com/viproject/lokalizi-support/blob/main/LokaliziLogo300.png)
+![Lokalizi Logo](https://github.com/viproject/lokalizi-help/blob/main/LokaliziLogo300.png)
 
 Using individual translators or translation agencies to localize mobile apps in most cases is not that straight forward. Also this approach is time-consuming and in the end is not always acceptable for individual developers or small development teams.
 
