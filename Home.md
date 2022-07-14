@@ -12,7 +12,7 @@ Using individual translators or translation agencies to localize mobile apps in 
 
 **Lokalizi app creates a faster way to translate and localize apps.**
 
-Lokalizi app is available for the Mac platform, free to install, and requires no monthly subscriptions. You only pay for what you use - your translation orders.
+Lokalizi app is available for the Mac platform, is free to install, and requires no monthly subscriptions. You only pay for what you use - your translation orders.
 
 ## What is Lokalizi app for?
 
