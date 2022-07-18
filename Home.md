@@ -6,13 +6,15 @@
 
 ## What is Lokalizi app?
 
-![Lokalizi Logo](https://github.com/viproject/lokalizi-help/blob/main/LokaliziLogo300.png)
+[![Lokalizi Logo](https://github.com/viproject/lokalizi-help/blob/main/LokaliziLogo300.png)](https://lokalizi.io)
 
 Using individual translators or translation agencies to localize mobile apps in most cases is not that straight forward. Also this approach is time-consuming and in the end is not always acceptable for individual developers or small development teams.
 
 **Lokalizi app creates a faster way to translate and localize apps.**
 
 Lokalizi app is available for the Mac platform, is free to install, and requires no monthly subscriptions. You only pay for what you use - your translation orders.
+
+<a href="https://apps.apple.com/us/app/lokalizi-io-apps-translations/id1609119570?mt=12&amp;itsct=apps_box_badge&amp;itscg=30200" style="display: inline-block; overflow: hidden; border-radius: 13px; width: 250px; height: 83px;"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/white/en-us?size=250x83&amp;releaseDate=1658016000&h=ead4d302329a66ee524faa8e2ff1e16e" alt="Download on the Mac App Store" style="border-radius: 13px; width: 250px; height: 83px;"></a>
 
 ## What is Lokalizi app for?
 
