@@ -56,7 +56,7 @@ The same principle is applied to the keys in Lokalizi app:
   <img src="images/LokaliziUploadButton.png" alt="Upload files"/>
 </p>
 
-To import translation keys you can use the `Upload files` button at the top of the main app screen or use the `T-Set -> Upload Files` main menu item to upload iOS .strings files and import translation keys.
+To import translation keys you can use the `Upload files` button at the top of the main app screen or use the `T-Set -> Upload Files` main menu item to upload iOS .strings files and import translation keys (main menu available on macOS version only).
 
 <br/><br/>
 
@@ -89,7 +89,7 @@ The current version of Lokalizi app only supports English as the base (source) l
   <img src="images/LokaliziUploadButton.png" alt="Add Key"/>
 </p>
 
-To add a key manually, use the `Add Key` button at the top of the main app screen or use the `T-Set -> Add Key` main menu item.
+To add a key manually, use the `Add Key` button at the top of the main app screen or use the `T-Set -> Add Key` main menu item (main menu available on macOS version only).
 
 <br/><br/>
 
@@ -152,7 +152,7 @@ The selected filter can be saved for further use within this T-Set (buttons `Sav
   <img src="images/LokaliziKeyListMenu.png" alt="Context Menu"/>
 </p>
 
-**Context Menu.** Context Menu is available by right-clicking on the row with the key information or by clicking on the `Menu` icon. Using the context menu you can perform the following actions:
+**Context Menu.** Context Menu is available by right-clicking on the row with the key information or by clicking on the `Menu` icon (on iPad version you should use long press on the row with the key information instead of right-clicking). Using the context menu you can perform the following actions:
 * **`Key Details`.** Open the Key Details screen to edit the key.
 * **`Search in Glossary`.** Open the Glossary screen to search for already translated phrases similar to this key. More information about the Glossary can be found on the [Glossary](#Glossary) page.
 * **`Copy as`.** Copy the key as a string in an iOS .strings file or as a text to the clipboard.
