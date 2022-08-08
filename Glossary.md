@@ -31,7 +31,7 @@ In the sidebar of the screen there is a Full-Text Options block. The use of the 
 * [Phrase Search Options](#Phrase-Search-Options)
 * [Query String Options](#Query-String-Options)
 
-In the main part of the screen there is a list of search results. The list shows the terms found and additional information about the available translations of the term. Right Click on a term line to get the context menu or double click to open the `Glossary Unit Details` screen.
+In the main part of the screen there is a list of search results. The list shows the terms found and additional information about the available translations of the term. Right-click (on Mac version) or long-press (on iPad version) on a term line to get the context menu or double click to open the `Glossary Unit Details` screen.
 
 <br /><br />
 
@@ -39,7 +39,7 @@ In the main part of the screen there is a list of search results. The list shows
   <img src="images/LokaliziGlosssaryUnitDetails.png" alt="Glossary"/>
 </p>
 
-The `Glossary Unit Details` screen contains a list of all translations of the term. The term is shown on the very first line, and below you can see all its translations. From this screen you can copy Source Text and Translation to the clipboard (use a right-click on the translation line to get the context menu).
+The `Glossary Unit Details` screen contains a list of all translations of the term. The term is shown on the very first line, and below you can see all its translations. From this screen you can copy Source Text and Translation to the clipboard (use a right-click (on Mac version) or long-press (on iPad version) on the translation line to get the context menu).
 
 
 **`Add as Keys` Button.** Creates a new key based on the given term and its translations.
