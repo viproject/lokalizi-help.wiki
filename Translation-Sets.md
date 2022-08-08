@@ -19,7 +19,7 @@ _How many keys can be loaded into one T-Set?_ If your app has multiple iOS .stri
   <img src="images/LokaliziNewTSet.png" alt="Add New T-Set"/>
 </p>
 
-You can create a new T-Set by clicking the `+` button at the top of the sidebar or by using the `T-Set -> New T-Set` main menu item.
+You can create a new T-Set by clicking the `+` button at the top of the sidebar or by using the `T-Set -> New T-Set` main menu item (main menu available on macOS version only).
 
 <br /><br />
 
@@ -46,7 +46,7 @@ On this screen you can either upload iOS .strings files and click `Done` or just
   <img src="images/LokaliziUploadButton.png" alt="Upload files"/>
 </p>
 
-You can use the `Settings` button at the top of the main app screen, or use the `T-Set -> Settings` main menu item to open the `T-Set Settings` screen.
+You can use the `Settings` button at the top of the main app screen, or use the `T-Set -> Settings` main menu item to open the `T-Set Settings` screen (main menu available on macOS version only).
 
 <br /><br />
 
