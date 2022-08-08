@@ -39,7 +39,7 @@ Lokalizi app groups content for translation into Translation Sets (T-Sets). More
 </p>
 
 The first step to using a translation service is to create a new T-Set.\
-Press the `+` button at the top of the sidebar or use the main menu item `T-Set -> New T-Set` (available on macOS version only).
+Press the `+` button at the top of the sidebar or use the main menu item `T-Set -> New T-Set` (main menu available on macOS version only).
 
 <br /><br />
 
@@ -67,7 +67,7 @@ On a new screen you can either upload iOS .strings files and click `Done` or jus
   <img src="images/LokaliziUploadButton.png" alt="Upload files"/>
 </p>
 
-You can upload iOS .strings files during T-Set creation as described above, or either you can use the `Upload files` button at the top of the main app screen or use the `T-Set -> Upload Files` main menu item (available on macOS version only).
+You can upload iOS .strings files during T-Set creation as described above, or either you can use the `Upload files` button at the top of the main app screen or use the `T-Set -> Upload Files` main menu item (main menu available on macOS version only).
 
 <br /><br />
 
@@ -93,7 +93,7 @@ The imported keys for translation will appear on the main app screen in the list
   <img src="images/LokaliziUploadButton.png" alt="Translate"/>
 </p>
 
-You can translate individual keys manually, more information about this can be found on the [Manage Keys](Manage-Keys) page, or you can order the translation of all keys in batches. Click the `Translate` button to create a new translation order, or use the `T-Set -> Translate` main menu item (available on macOS version only).
+You can translate individual keys manually, more information about this can be found on the [Manage Keys](Manage-Keys) page, or you can order the translation of all keys in batches. Click the `Translate` button to create a new translation order, or use the `T-Set -> Translate` main menu item (main menu available on macOS version only).
 
 <br /><br />
 
@@ -147,7 +147,7 @@ After the order has been completed, the results of the translations are automati
   <img src="images/LokaliziUploadButton.png" alt="Export Keys"/>
 </p>
 
-You can use the `Export Keys` button at the top of the main app screen, or use the `T-Set -> Export Keys` main menu item (available on macOS version only) to export keys.
+You can use the `Export Keys` button at the top of the main app screen, or use the `T-Set -> Export Keys` main menu item (main menu available on macOS version only) to export keys.
 
 <br />
 
