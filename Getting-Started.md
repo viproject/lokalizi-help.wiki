@@ -12,7 +12,8 @@
 
 <br />
 
-Lokalizi is available as an app for the Mac platform and can be downloaded on App Store [here](https://apps.apple.com/us/app/lokalizi-io/id1609119570?itsct=apps_box_badge&amp;itscg=30200).
+Lokalizi is available as an app for the Mac platform and can be downloaded on App Store <a href="https://apps.apple.com/us/app/lokalizi-io/id1609119570?itsct=apps_box_badge&amp;itscg=30200" target="_blank"> here </a>.
+
 
 ## 2 - Sign Up
 
